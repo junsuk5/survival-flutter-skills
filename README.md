@@ -15,8 +15,8 @@ AI(Cursor, Gemini, Claude)에게 무작정 코드를 짜달라고 하고 계신�
 ## 🎓 [Special Offer] 진짜 '근본'을 마스터하는 법
 이 가이드는 실전의 입구일 뿐입니다. 19년 차 개발자의 모든 노하우가 집약된 **대규모 앱 설계 전략**과 **MVI 실무 적용법**을 지금 바로 인프런에서 만나보세요.
 
-### 👉 [플러터 생존코딩 - 실전 아키텍처 마스터 클래스 바로가기](https://inf.run/Dg77V)
-*이 링크를 통해 수강하시면 선생님의 활동에 큰 힘이 됩니다!*
+### 👉 [Flutter 고급 - 현업 수준의 아키텍처 바로가기](https://inf.run/Dg77V)
+*이 링크를 통해 수강하시면 저에게 큰 힘이 됩니다!*
 
 ---
 
@@ -28,7 +28,7 @@ AI 에이전트가 가장 잘하는 것은 '규격화된 작업'입니다. 이 �
 ### 2. 흔들리지 않는 '근본' 아키텍처
 * **MVI (Model-View-Intent):** 상태를 불변(Immutable)으로 관리하여 데이터 흐름을 한눈에 파악합니다.
 * **Root Component:** 앱의 중심을 잡아 의존성 엉킴을 원천 차단합니다.
-* **Scalability:** 단순 Todo 앱을 넘어, 복잡한 실전 레시피 필터나 이커머스 서비스까지 확장 가능합니다.
+* **Scalability:** 복잡한 실전 서비스까지 확장 가능합니다.
 
 
 
@@ -36,4 +36,10 @@ AI 에이전트가 가장 잘하는 것은 '규격화된 작업'입니다. 이 �
 
 ## 🛠 사용 방법 (Quick Start)
 
-이 프로젝트의 폴더를 .agents/skills/ 에 복사합니다. claude, codex, gemini 같은 AI 에이전트에서 바로 사용 가능합니다.
+```
+npx skills add junsuk5/survival-flutter-skills --skill '*' --agent universal
+```
+
+또는 이 프로젝트의 스킬 폴더를 .agents/skills 에 복사합니다. 
+
+claude, codex, gemini 같은 AI 에이전트에서 바로 사용 가능합니다.
