@@ -36,12 +36,12 @@ AI 에이전트가 가장 잘하는 것은 '규격화된 작업'입니다. 이 �
 
 ## 🛠 사용 방법 (Quick Start)
 
-# Gemini, Antigravity
+# Gemini CLI, Antigravity
 ```
 npx skills add junsuk5/survival-flutter-skills --skill '*' --agent universal
 ```
 
-# claude
+# claude code
 ```
 npx skills add junsuk5/survival-flutter-skills --skill '*' --agent claude-code
 ```
