@@ -36,10 +36,17 @@ AI 에이전트가 가장 잘하는 것은 '규격화된 작업'입니다. 이 �
 
 ## 🛠 사용 방법 (Quick Start)
 
+# Gemini, Antigravity
 ```
 npx skills add junsuk5/survival-flutter-skills --skill '*' --agent universal
 ```
 
-또는 이 프로젝트의 스킬 폴더를 .agents/skills 에 복사합니다. 
+# claude
+```
+npx skills add junsuk5/survival-flutter-skills --skill '*' --agent claude-code
+```
 
-claude, codex, gemini 같은 AI 에이전트에서 바로 사용 가능합니다.
+# codex
+```
+npx skills add junsuk5/survival-flutter-skills --skill '*' --agent codex
+```
